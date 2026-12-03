@@ -2,6 +2,18 @@ apiVersion: v1
 entries:
   gcp-workload-identity-federation-webhook:
   - apiVersion: v2
+    appVersion: 0.6.3
+    created: "2026-12-03T20:48:07.87653301Z"
+    description: A Helm chart for gcp-workload-identity-federation-webhook
+    digest: 4244ac7b893236489134c8dabe8d2e945842f21e18d9afd93c72950b6e5873f9
+    home: https://github.com/pfnet-research/gcp-workload-identity-federation-webhook/
+    kubeVersion: ^1.21.0-0
+    name: gcp-workload-identity-federation-webhook
+    type: application
+    urls:
+    - https://getditto.github.io/gcp-workload-identity-federation-webhook/gcp-workload-identity-federation-webhook-0.6.3.tgz
+    version: 0.6.3
+  - apiVersion: v2
     appVersion: 0.6.2
     created: "2026-03-23T20:51:53.008275342Z"
     description: A Helm chart for gcp-workload-identity-federation-webhook
@@ -49,4 +61,4 @@ entries:
     urls:
     - https://getditto.github.io/gcp-workload-identity-federation-webhook/gcp-workload-identity-federation-webhook-0.5.1.tgz
     version: 0.5.1
-generated: "2026-03-23T20:51:53.007588196Z"
+generated: "2026-12-03T20:48:07.875163469Z"
